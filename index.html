@@ -232,6 +232,10 @@ nav a{min-height:40px;display:inline-flex;align-items:center;font-size:.82rem}
 .pt{font-size:clamp(.78rem,3.1vw,1rem)}
 th{font-size:.8rem}
 @media(max-width:420px){nav a{padding:0 9px;font-size:.8rem}}
+
+.qr img{width:min(272px,100%);height:auto;aspect-ratio:1;padding:14px}
+.qr{width:min(272px,100%)}
+@media(min-width:640px){.qr img{width:250px}.qr{width:250px}}
 </style>
 </head>
 <body>
@@ -279,7 +283,7 @@ th{font-size:.8rem}
 <section id="join">
   <h2 class="pt"><span>Join the raffle</span></h2>
   <div class="jn">
-    <div class="qr"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAlgAAAJYAQAAAACWHaVxAAADqklEQVR42u2dTW6kMBBGvxpayrL7BjkKfbPR3Iw+Sm4Ay0igmoVtXIZeZjQSft50APstLOVTuf5srh8bvwQLFixYsGDBggULFqz/yZK7e2Pjj+6r7u7pZ5IGnzV6/qbB57RqDmsGd3dn72HBujQr/aPX//7FnrKP9LTZp/+x/M2/7VFVIw/2HhasS7Nu5Y/lIWlYJcnyq80kKauADevdX6bBl4dkYeY4sfewYPWhE29OJGo0RFoeo2uzu7+MvYcFq3edSMZCUobJhlUaJ0vWhQ2+WNQQ9h4WrMuzsh8z+Ceq82Etvou5zJvCqjn4J/BjwoLVAWuzPB5VGewjqobdtNhvz9EPu0l6lUXsPSxYHdgT7agfc1z0bEhUAyQM9h4WrIufO+byYj9wlDSKfMRIT1U84gJ0AhasK7Nu1XSIr+/z7rLUsOZvwYHpm4UFOUrK3sOCdXn/xDNpgVkxFjb7dHf/Tt9yWuZWXBhfxTvxVDZA2HtYsDrwT2RXRDl3tNGPPd5xP8zk3AELVk/+iYOTcq2S4CXQUYKl2U0RXJ3oBCxYF7cndpdlsBlKRUcqB6tVYX56Qidgwerj3JElQc1JIwQ6ythjIW31KDoBC9Z1WU28w4akEcO6PCTLL1Ogo8hKmmIpJOJNnIS9hwXr4ueOJBAlK+J40siJE9WT0aRYcO6ABasDVmw14S6lFG0VLVjsmX5yivboZYEkvcjbhgWrG//E2NSBxRFshhIJDf4J4qKwYHWhE7WGI5w0YhpFrRcdauh0EvWisGD12R8zj3Hvj6mD6TBXK4S4KCxYnfkxY63XcUJra0zvy0bZe1iwLq8TakyHXSBaCyIaGRL5E7Bg9ejHDMeI+DO9j4TSfwIWrD7tiXo5R1P00fawKbbGSn0HLFi96ETMpZoUzYpJp6qwEDolzwoWrM7qRcdjJDRcC9ZOGQ8GCDoBC1Yv9sQUPJdvM7Xv7/InyLOCBatPe6LJuWxDoNIp3oFOwILVhU6877cdWk20DsxTLASdgAWrA3sijLG5qFzS0bk5V0OiPqETsGBdl5X7T4SbAveOE970n8hFobnRdu5NoabtNnsPC9bFWYuZ2S2aFZKkl7VxUfvwL3uWC8TylLyOvYcF69LnjvY0sX+ZVfOszh0xJ/pjwoLVs06cu+qeQiLhrjB0AhasPnTCmysCdYiSSofaj33ciXfAgtWJTujgmDhfztGmSrSJWdgTsGBdmmXOfsGCBQsWLFiwYMGCBevfsv4CTnHlHL3va4cAAAAASUVORK5CYII=" alt="QR code for the raffle entry form" width="200" height="200"><small>Scan with another phone</small></div>
+    <div class="qr"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAlgAAAJYAQAAAACWHaVxAAADqklEQVR42u2dTW6kMBBGvxpayrL7BjkKfbPR3Iw+Sm4Ay0igmoVtXIZeZjQSft50APstLOVTuf5srh8bvwQLFixYsGDBggULFqz/yZK7e2Pjj+6r7u7pZ5IGnzV6/qbB57RqDmsGd3dn72HBujQr/aPX//7FnrKP9LTZp/+x/M2/7VFVIw/2HhasS7Nu5Y/lIWlYJcnyq80kKauADevdX6bBl4dkYeY4sfewYPWhE29OJGo0RFoeo2uzu7+MvYcFq3edSMZCUobJhlUaJ0vWhQ2+WNQQ9h4WrMuzsh8z+Ceq82Etvou5zJvCqjn4J/BjwoLVAWuzPB5VGewjqobdtNhvz9EPu0l6lUXsPSxYHdgT7agfc1z0bEhUAyQM9h4WrIufO+byYj9wlDSKfMRIT1U84gJ0AhasK7Nu1XSIr+/z7rLUsOZvwYHpm4UFOUrK3sOCdXn/xDNpgVkxFjb7dHf/Tt9yWuZWXBhfxTvxVDZA2HtYsDrwT2RXRDl3tNGPPd5xP8zk3AELVk/+iYOTcq2S4CXQUYKl2U0RXJ3oBCxYF7cndpdlsBlKRUcqB6tVYX56Qidgwerj3JElQc1JIwQ6ythjIW31KDoBC9Z1WU28w4akEcO6PCTLL1Ogo8hKmmIpJOJNnIS9hwXr4ueOJBAlK+J40siJE9WT0aRYcO6ABasDVmw14S6lFG0VLVjsmX5yivboZYEkvcjbhgWrG//E2NSBxRFshhIJDf4J4qKwYHWhE7WGI5w0YhpFrRcdauh0EvWisGD12R8zj3Hvj6mD6TBXK4S4KCxYnfkxY63XcUJra0zvy0bZe1iwLq8TakyHXSBaCyIaGRL5E7Bg9ejHDMeI+DO9j4TSfwIWrD7tiXo5R1P00fawKbbGSn0HLFi96ETMpZoUzYpJp6qwEDolzwoWrM7qRcdjJDRcC9ZOGQ8GCDoBC1Yv9sQUPJdvM7Xv7/InyLOCBatPe6LJuWxDoNIp3oFOwILVhU6877cdWk20DsxTLASdgAWrA3sijLG5qFzS0bk5V0OiPqETsGBdl5X7T4SbAveOE970n8hFobnRdu5NoabtNnsPC9bFWYuZ2S2aFZKkl7VxUfvwL3uWC8TylLyOvYcF69LnjvY0sX+ZVfOszh0xJ/pjwoLVs06cu+qeQiLhrjB0AhasPnTCmysCdYiSSofaj33ciXfAgtWJTujgmDhfztGmSrSJWdgTsGBdmmXOfsGCBQsWLFiwYMGCBevfsv4CTnHlHL3va4cAAAAASUVORK5CYII=" alt="QR code for the raffle entry form" width="272" height="272"><small>Scan with another phone</small></div>
     <div class="jt">
       <p>Scan the QR or tap the button, then fill out the entry form to join the raffle.</p>
       <a class="btn" href="https://hk-paas.transsion.com/cmp-campaign-h5/questionnaire/L202611120001" target="_blank" rel="noopener">Fill up the form</a>
